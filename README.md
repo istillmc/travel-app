@@ -1,0 +1,1 @@
+A simple travel app implementation. The main interface and attraction detail pages have been completed, along with a simulated booking and payment page. Other app features are still under development.
